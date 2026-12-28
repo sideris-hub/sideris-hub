@@ -1,5 +1,3 @@
-# Sofa Sideris
-
 > **Разработчик:** Sofa Sideris · [GitHub](https://github.com/sideris-hub) · [Telegram: @siderisSA](https://t.me/siderisSA) · [Другие проекты](https://sideris-hub.github.io/)
 
 Разрабатываю Telegram-ботов и веду проекты: от первого разговора с заказчиком до работающего продукта. Учусь машинному обучению в ШАД МТС.
