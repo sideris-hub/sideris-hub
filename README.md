@@ -19,6 +19,7 @@
 - **[Бот с напоминаниями](https://github.com/sideris-hub/reminder-bot).** Напоминает, пока не сделаешь. С чёрным юмором и матом. [Открыть](https://t.me/sidremind_bot)
 - **[Бот с мониторингом](https://github.com/sideris-hub/chto-upalo-bot).** Пишет, когда сайт упал и когда поднялся. [Открыть](https://t.me/chto_upalo_bot)
 - **[happy](https://github.com/sideris-hub/happy).** Открытки из живого ASCII. [Открыть](https://sideris-hub.github.io/happy/)
+- **[quietly](https://github.com/sideris-hub/quietly).** Доска задач и календарь настроения, нарисованные карандашом. [Открыть](https://sideris-hub.github.io/quietly/)
 
 ## Стек
 
