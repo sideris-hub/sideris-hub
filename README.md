@@ -6,6 +6,7 @@
 
 - **[Бот для кинолога](https://github.com/sideris-hub/kinolog-bot).** Рассказывает об услугах, собирает анкету о собаке и сразу присылает её кинологу. [Открыть бота](https://t.me/MorganWhiskey_bot)
 - **[Бот с напоминаниями](https://github.com/sideris-hub/reminder-bot).** Понимает «завтра в 10 позвонить маме» и напоминает, пока не сделаешь. С чёрным юмором и матом. [Открыть бота](https://t.me/sidremind_bot)
+- **[Что упало?](https://github.com/sideris-hub/chto-upalo-bot).** Следит за сайтами и пишет, когда что-то упало и когда поднялось. [Открыть бота](https://t.me/chto_upalo_bot)
 - **[happy](https://github.com/sideris-hub/happy).** Открытки из живого ASCII: выбираешь повод, пишешь пару слов и отправляешь ссылкой. [Сделать открытку](https://sideris-hub.github.io/happy/)
 
 ## Стек
