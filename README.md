@@ -10,7 +10,13 @@
 
 ## Стек
 
-![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?logo=telegram&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0B7BC1?logo=docker&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Git](https://img.shields.io/badge/Git-C9401F?logo=git&logoColor=white)
+<table>
+<tr><td>Боты и серверы</td><td><img alt="Python" src="https://img.shields.io/badge/Python-3670A0?logo=python&amp;logoColor=white"> <img alt="aiogram" src="https://img.shields.io/badge/aiogram-2CA5E0?logo=telegram&amp;logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?logo=sqlite&amp;logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0B7BC1?logo=docker&amp;logoColor=white"></td></tr>
+<tr><td>Веб</td><td><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&amp;logoColor=61DAFB"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&amp;logoColor=white"></td></tr>
+<tr><td>Тесты и сборка</td><td><img alt="pytest" src="https://img.shields.io/badge/pytest-0A7E8C?logo=pytest&amp;logoColor=white"> <img alt="Cypress" src="https://img.shields.io/badge/Cypress-04724D?logo=cypress&amp;logoColor=white"> <img alt="Selenium" src="https://img.shields.io/badge/Selenium-2B7A3D?logo=selenium&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-C9401F?logo=git&amp;logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2671E5?logo=githubactions&amp;logoColor=white"></td></tr>
+<tr><td>Данные</td><td><img alt="pandas" src="https://img.shields.io/badge/pandas-150458?logo=pandas&amp;logoColor=white"> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-C75B12?logo=jupyter&amp;logoColor=white"></td></tr>
+<tr><td>Нейросети</td><td><img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0F7B62"> <img alt="Claude" src="https://img.shields.io/badge/Claude-B8573A?logo=claude&amp;logoColor=white"> <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?logo=ollama&amp;logoColor=white"></td></tr>
+</table>
 
 ## Активность
 
