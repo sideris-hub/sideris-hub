@@ -14,7 +14,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?logo=telegram&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0B7BC1?logo=docker&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Git](https://img.shields.io/badge/Git-C9401F?logo=git&logoColor=white)
 
-## Статистика
+## Активность
 
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sideris-hub&locale=ru&disable_animations=true&theme=github-dark-blue">
